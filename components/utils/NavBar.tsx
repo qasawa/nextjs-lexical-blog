@@ -59,7 +59,7 @@ export const NavBar = () => {
           <div
             className="cursor-pointer mx-1 rounded-full p-1 text-3xl text-black hover:bg-gray-200 dark:text-gray-50 dark:hover:bg-gray-800"
             onClick={handleSwitchTheme}
-            title={theme === "اعتيادي" ? "تحويل للرؤية الداكنة" : "تحويل للرؤية الاعتيادية"}
+            title={theme === "light" ? "تحويل للرؤية الداكنة" : "تحويل للرؤية الاعتيادية"}
           >
             {theme === "light" ? <MdOutlineDarkMode /> : <MdOutlineLightMode />}
           </div>
@@ -94,7 +94,7 @@ export const NavBar = () => {
           onClick={() => setIsSideNavOpen(false)}
           title="Search the posts"
         >
-          {"SEARCH"}
+          {"البحث"}
         </Link>
         <div
           className="flex text-xl p-3 cursor-pointer border-b border-dashed justify-end hover:text-sky-500"
@@ -102,11 +102,11 @@ export const NavBar = () => {
         >
           <div
             className="cursor-pointer mx-1 my-auto rounded-full text-2xl"
-            title={theme === "اعتيادي" ? "تحويل للرؤية الداكنة" : "تحويل للرؤية الاعتيادية"}
+            title={theme === "light" ? "تحويل للرؤية الداكنة" : "تحويل للرؤية الاعتيادية"}
           >
             {theme === "light" ? <MdOutlineDarkMode /> : <MdOutlineLightMode />}
           </div>
-          <div className="my-auto">{theme === "light" ? "DARK" : "LIGHT"}</div>
+          <div className="my-auto">{theme === "light" ? "داكن" : "فاتح"}</div>
         </div>
       </SheetContent>
     </Sheet>
